@@ -1,0 +1,10 @@
+name: InfectedSMP
+version: 1.0.0
+main: com.enderdevelopment.plugin.Main
+api-version: "1.21"
+commands:
+  infection:
+    description: InfectedSMP main command.
+    usage: /infection <start|infect|cure|list|give> [player]
+    permission: infectedsmp.admin
+    permission-message: You do not have permission to use this command.
